@@ -1,0 +1,9 @@
+{
+ "dataset": "geo_aktuelle_tiefbauprojekte_im_oeffentlichen_grund",
+ "title": "Aktuelle Tiefbauprojekte im öffentlichen Grund",
+ "metadata_modified": "2026-11-30T07:51:55.948481",
+ "downloaded": "2026-11-30",
+ "files": {
+  "tiefbau__aer_baustellen_a.geojson": "https://www.ogd.stadt-zuerich.ch/wfs/geoportal/Aktuelle_Tiefbauprojekte_im_oeffentlichen_Grund (layer aer_baustellen_a)"
+ }
+}
